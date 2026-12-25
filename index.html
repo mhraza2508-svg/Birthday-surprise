@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Bachaww ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+
+        <div id="welcomeScreen">
+            <h1>STOPPP! 🥺❤️</h1>
+
+            <p>
+                The most special girl in Hasnain's world
+                has a birthday today!
+            </p>
+
+            <p>
+                A little surprise is waiting for you,
+                Mera Bachaww. 🌹
+            </p>
+
+            <button onclick="openSurprise()">
+                OPEN YOUR SURPRISE ❤️
+            </button>
+        </div>
+
+        <div id="giftScreen" class="hidden">
+            <h1>A Little Gift For You! 🎁</h1>
+            <p>Something special is waiting inside...</p>
+
+            <div class="gift" onclick="openGift()">
+                <div class="gift-lid"></div>
+                <div class="gift-box">❤️</div>
+                <div class="gift-ribbon"></div>
+            </div>
+
+            <p class="tap-text">Tap the gift to open it! 💕</p>
+        </div>
+<div id="cakeScreen" class="hidden">
+
+    <h1>Make a Wish, Mera Bachaww! 🥺❤️</h1>
+
+    <p>Your special day deserves a special wish! ✨</p>
+
+    <div class="cake">
+        <div class="candle">
+            <div id="flame"></div>
+        </div>
+
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+    </div>
+
+    <button id="blowButton" onclick="blowCandle()">
+        BLOW THE CANDLE 💨
+    </button>
+
+    <h2 id="wishMessage" class="hidden">
+        YOUR WISH IS ON ITS WAY TO THE UNIVERSE! ✨❤️
+    </h2>
+
+    <button id="letterButton" class="hidden" onclick="showLetter()">
+        OPEN YOUR LOVE LETTER 💌
+    </button>
+
+</div>
+        <div id="letterScreen" class="hidden">
+            <h1>HAPPY BIRTHDAY! 🎂</h1>
+
+            <div class="rose">🌹</div>
+
+            <div class="letter">
+                <h2>MERA BACHAWW ❤️</h2>
+
+                <p>
+                    You are my happiness, my favourite person
+                    and my sweetest blessing.
+                </p>
+
+                <p>
+                    I wish I could make every moment of your life
+                    as beautiful as you make mine.
+                </p>
+
+                <p>
+                    Keep smiling, keep shining and always
+                    remember that Hasnain loves you! ❤️
+                </p>
+
+                <h3>Forever Yours,<br>Hasnain ❤️</h3>
+            </div>
+        </div>
+
+    </div>
+
+  <audio id="birthdayMusic" loop>
+    <source src="heeriye.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

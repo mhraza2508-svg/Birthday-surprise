@@ -1,0 +1,290 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Georgia', serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #120000,
+        #5c0011,
+        #a00028,
+        #1a0005
+    );
+}
+
+.card {
+    width: 100%;
+    max-width: 600px;
+    padding: 35px 25px;
+    border: 2px solid #ff4d6d;
+    border-radius: 25px;
+    background: rgba(35, 0, 8, 0.95);
+    box-shadow: 0 0 30px #ff1744;
+    animation: appear 1s ease;
+}
+
+h1 {
+    color: #ff4d6d;
+    font-size: 30px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff1744;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: #ff4d6d;
+    box-shadow: 0 0 20px #ff1744;
+}
+
+.hidden {
+    display: none;
+}
+
+/* GIFT BOX */
+
+.gift {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 65px auto 30px;
+    cursor: pointer;
+    animation: bounce 1.5s infinite;
+}
+
+.gift-box {
+    position: absolute;
+    bottom: 0;
+    width: 150px;
+    height: 110px;
+    background: #ff1744;
+    border: 3px solid #ff9aaa;
+    border-radius: 8px;
+    font-size: 40px;
+    line-height: 110px;
+    z-index: 2;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 0;
+    left: -10px;
+    width: 170px;
+    height: 35px;
+    background: #ff4d6d;
+    border: 3px solid #ffb3c1;
+    border-radius: 8px;
+    z-index: 3;
+    transform-origin: left bottom;
+    transition: 0.8s;
+}
+
+.gift-ribbon {
+    position: absolute;
+    top: 35px;
+    left: 65px;
+    width: 20px;
+    height: 115px;
+    background: #ffd6df;
+    z-index: 4;
+}
+
+.gift.open .gift-lid {
+    transform: translateY(-65px) rotate(-25deg);
+}
+
+.tap-text {
+    color: #ffd6df;
+}
+
+/* LOVE LETTER */
+
+.letter {
+    margin-top: 20px;
+    padding: 25px;
+    border: 2px solid #ff8fa3;
+    border-radius: 15px;
+    background: #fff0f3;
+    color: #650019;
+    box-shadow: 0 0 20px #ff4d6d;
+    animation: appear 1.5s ease;
+}
+
+.letter h2 {
+    color: #c00035;
+}
+
+.letter p {
+    font-size: 17px;
+}
+
+.letter h3 {
+    margin-top: 25px;
+    color: #c00035;
+    line-height: 1.6;
+}
+
+.rose {
+    font-size: 85px;
+    animation: rosePop 1.5s ease, roseGlow 2s infinite alternate;
+}
+
+/* ANIMATIONS */
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes rosePop {
+    from {
+        transform: scale(0);
+    }
+
+    to {
+        transform: scale(1);
+    }
+}
+
+@keyframes roseGlow {
+    from {
+        filter: drop-shadow(0 0 5px #ff1744);
+    }
+
+    to {
+        filter: drop-shadow(0 0 20px #ff1744);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+/* BIRTHDAY CAKE */
+
+.cake {
+    position: relative;
+    width: 220px;
+    margin: 100px auto 35px;
+}
+
+.cake-bottom {
+    width: 220px;
+    height: 65px;
+    background: #ff4d6d;
+    border-radius: 10px 10px 20px 20px;
+    border-bottom: 8px solid #c00035;
+}
+
+.cake-middle {
+    width: 190px;
+    height: 45px;
+    background: #ffb3c1;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.cake-top {
+    width: 160px;
+    height: 35px;
+    background: #fff0f3;
+    margin: auto;
+    border-radius: 50% 50% 10px 10px;
+}
+
+.candle {
+    position: absolute;
+    bottom: 145px;
+    left: 100px;
+    width: 20px;
+    height: 65px;
+    background: repeating-linear-gradient(
+        45deg,
+        white,
+        white 5px,
+        #ff4d6d 5px,
+        #ff4d6d 10px
+    );
+    border-radius: 5px;
+}
+
+#flame {
+    position: absolute;
+    width: 22px;
+    height: 32px;
+    background: orange;
+    border-radius: 50% 50% 50% 50%;
+    top: -32px;
+    left: -1px;
+    box-shadow: 0 0 20px orange;
+    animation: flicker 0.5s infinite alternate;
+}
+
+@keyframes flicker {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.15);
+    }
+}
+
+#flame.extinguished {
+    display: none;
+}
+
+#wishMessage {
+    color: #ff8fa3;
+    animation: appear 1s ease;
+}
